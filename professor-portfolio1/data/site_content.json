@@ -1,0 +1,37 @@
+{
+  "footerContact": {
+    "email": "support@profportfolio.in",
+    "phone": "+91 (044) 2235-7004",
+    "address": "Guindy Institutional Area, Chennai, Tamil Nadu 600025",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Professor Portfolio on Instagram",
+        "href": "https://instagram.com/professorportfolio"
+      },
+      {
+        "id": "facebook",
+        "label": "Professor Portfolio on Facebook",
+        "href": "https://facebook.com/professorportfolio"
+      },
+      {
+        "id": "twitter",
+        "label": "Professor Portfolio on Twitter",
+        "href": "https://twitter.com/profportfolio"
+      }
+    ]
+  },
+  "policies": {
+    "termsLastUpdated": "December 2026",
+    "privacyLastUpdated": "December 2026",
+    "refundLastUpdated": "December 2026",
+    "grievanceOfficer": {
+      "name": "Dr. Anand Kumar (TODO: Confirm Name)",
+      "designation": "Grievance & Compliance Officer",
+      "email": "grievance@profportfolio.in",
+      "acknowledgeWithin": "48 hours",
+      "resolveWithin": "30 days"
+    }
+  },
+  "lastBackupAt": null
+}

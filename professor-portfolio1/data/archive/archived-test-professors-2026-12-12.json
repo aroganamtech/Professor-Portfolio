@@ -1,0 +1,1247 @@
+[
+  {
+    "id": "prof-usr-1795077724061-cs5ve",
+    "name": "adrin adrin",
+    "username": "adrwinjr",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "adrwinjr@gmail.com",
+    "phone": "+91 2344555555",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "maritalStatus": "Single",
+    "dob": "1111-11-11",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [
+      {
+        "id": "msg-1795086662537",
+        "sender": "user",
+        "senderName": "Dr. Ramesh Kumar",
+        "text": "🤝 Collaborative Research Inquiry",
+        "timestamp": "04:41 PM"
+      },
+      {
+        "id": "msg-reply-1795086662548",
+        "sender": "professor",
+        "senderName": "adrin adrin",
+        "text": "Hello! Thank you for getting in touch. I would be pleased to collaborate on this research. Let us coordinate the review and scheduling.",
+        "timestamp": "04:41 PM"
+      }
+    ],
+    "passwordHash": "f4dce53c87641c501adb2c42928a5ef8:6edab4d100d16c5d8a3d2c5ed18fb942f3ba98c13bacb683a7eec861f0b50afa44b953adf30ec5c5cc9abc0f647ca5deb1109cb625308adc0240d2486d3e95f2",
+    "password": "123452",
+    "plan": "Pro Plan",
+    "credits": 200,
+    "creditsSpent": 25
+  },
+  {
+    "id": "prof-usr-1794883969504-jnch1",
+    "name": "adrin adrin",
+    "username": "adrinjr",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "adrinjr@gmail.com",
+    "phone": "+91 2222222222",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "maritalStatus": "Single",
+    "dob": "1111-11-11",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "51c958de1a5a36f1dd7592caa83fb539:a96dd0bf4595f2a0d453fafc246a3d27c3aba1298722c7c6ca7c36c86925f1ff9c9e758b38c3138088890e31a86de1e1f6518e24c8ee9d77b661107e1231e448",
+    "password": "123456",
+    "credits": 30,
+    "plan": "Pro Plan",
+    "creditsSpent": 25
+  },
+  {
+    "id": "prof-usr-1794766244955-amufd",
+    "name": "12345 6789",
+    "username": "qqq",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "qqq@gmail.com",
+    "phone": "+91 1111111111",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "1111-11-11",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "10be96a99866c093e7578ced48e9123e:0342ea0d4fd044ffb829a52ce4d5c802702452d3c63a6ace5734a28f93db96e5365c856961541f6b1be67d1e6e8b1366b18f48b3ec37e6a1d58a0d4d55d9f5af",
+    "password": "111111",
+    "plan": "Free Plan",
+    "credits": 10,
+    "creditsSpent": 2,
+    "isVerified": false
+  },
+  {
+    "id": "prof-usr-1794765322530-2gusj",
+    "name": "sdfadf dsafasdf",
+    "username": "4545454",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "4545454@gmail.com",
+    "phone": "+91 2343545646",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "275760-04-05",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "66c23ba29255aa8197e2bb8a7691ea2f:2f2a525999979c7b537479a3be0baa98b2d532d1962ec6c8bfc2247e23078ccf472d340998e9a37760e65120981fecc4f7ff8d1968ff948af94963b747712f09",
+    "password": "123455",
+    "plan": "Beginner Plan",
+    "credits": 50,
+    "creditsSpent": 10
+  },
+  {
+    "id": "prof-usr-1794664067676-jodel",
+    "name": "adrin adrin",
+    "username": "adrxnjr",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "adrxnjr@gmail.com",
+    "phone": "+91 8870910644",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "maritalStatus": "Single",
+    "dob": "2007-06-21",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "3b840744035e733862c33391bcf6019e:5366aa7aef38353abe2b7647325488a2fdc3cd393bb242c938282cd78b2fd156f714fd57a5910caf9f9ca6c1a65198ad8d755024fbc554d751a3ecde80d46986",
+    "password": "123456",
+    "credits": 10,
+    "plan": "Free Plan",
+    "creditsSpent": 2
+  },
+  {
+    "id": "prof-usr-1794478567045-wlnie",
+    "name": "test 6",
+    "username": "test6",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test6@gmail.com",
+    "phone": "+91 6561651511",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "maritalStatus": "Single",
+    "dob": "2026-11-04",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [],
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "33cfab0cb54ed825d77f1c603520f4c1:4e75a3b6a9bea4491d057fa4800b06fc8514f0c8f575b7f0ce733a86be15c9b0708c34f670eb8e06cc5069a3aeef0864298c8bd82d585d1f1bb7cfcc4a0876cd",
+    "password": "123456",
+    "phoneVisibility": "blur",
+    "emailVisibility": "blur",
+    "privacySettings": {
+      "phoneVisibility": "blur",
+      "emailVisibility": "blur",
+      "publicVisibility": true,
+      "showContactDetails": true,
+      "allowDirectMessages": true
+    },
+    "plan": "Pro Plan",
+    "credits": 200,
+    "creditsSpent": 25,
+    "isVerified": false
+  },
+  {
+    "id": "prof-test_loc_1794404574683-4765",
+    "name": "Dr. Test Professor",
+    "username": "test_loc_1794404574683",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "Department of Computer Science and Engineering (CSE)",
+    "institution": "IIT Madras",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test_loc_1794404574683@example.com",
+    "phone": "+91 9876562412",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "degree": "PhD",
+    "degreeDetail": "PhD (Computer Science and Engineering (CSE))",
+    "major": "Computer Science and Engineering (CSE)",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [
+      "Artificial Intelligence"
+    ],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "Ph.D.",
+        "specialization": "Artificial Intelligence",
+        "institution": "IIT Madras, IIT Madras (Chennai, Tamil Nadu)",
+        "year": "2024"
+      },
+      {
+        "sNo": 2,
+        "degree": "M.E. / M.Tech.",
+        "specialization": "Computer Science and Engineering",
+        "institution": "IISc, IISc Bangalore (Bengaluru Urban, Karnataka)",
+        "year": "2020"
+      },
+      {
+        "sNo": 3,
+        "degree": "B.E. – Bachelor of Engineering",
+        "specialization": "Computer Science and Engineering (CSE)",
+        "institution": "PSG Tech, Anna University (Coimbatore, Tamil Nadu)",
+        "year": "2018"
+      },
+      {
+        "sNo": 4,
+        "degree": "Diploma in Mech",
+        "specialization": "Mechanical Engineering",
+        "institution": "Govt Polytechnic (Salem, Tamil Nadu)",
+        "year": "2014"
+      },
+      {
+        "sNo": 5,
+        "degree": "12th (HSC)",
+        "specialization": "Bio-Maths",
+        "institution": "St. Joseph HSS (State Board) (Chennai, Tamil Nadu)",
+        "year": "2012"
+      },
+      {
+        "sNo": 6,
+        "degree": "10th (SSLC)",
+        "specialization": "Secondary School",
+        "institution": "Govt High School (State Board) (Coimbatore, Tamil Nadu)",
+        "year": "2010"
+      }
+    ],
+    "tenthInfo": {
+      "school": "Govt High School",
+      "board": "State Board",
+      "year": "2010",
+      "state": "Tamil Nadu",
+      "district": "Coimbatore"
+    },
+    "twelfthInfo": {
+      "school": "St. Joseph HSS",
+      "board": "State Board",
+      "stream": "Bio-Maths",
+      "year": "2012",
+      "state": "Tamil Nadu",
+      "district": "Chennai"
+    },
+    "diplomaInfo": {
+      "diplomaName": "Diploma in Mech",
+      "stream": "Mechanical Engineering",
+      "college": "Govt Polytechnic",
+      "year": "2014",
+      "state": "Tamil Nadu",
+      "district": "Salem"
+    },
+    "ugInfo": {
+      "degree": "B.E. – Bachelor of Engineering",
+      "major": "Computer Science and Engineering (CSE)",
+      "college": "PSG Tech",
+      "university": "Anna University",
+      "year": "2018",
+      "state": "Tamil Nadu",
+      "district": "Coimbatore"
+    },
+    "pgInfo": {
+      "degree": "M.E. / M.Tech.",
+      "major": "Computer Science and Engineering",
+      "college": "IISc",
+      "university": "IISc Bangalore",
+      "year": "2020",
+      "state": "Karnataka",
+      "district": "Bengaluru Urban"
+    },
+    "doctorateInfo": {
+      "status": "Completed",
+      "doctorateType": "Ph.D. (Doctor of Philosophy)",
+      "major": "Artificial Intelligence",
+      "college": "IIT Madras",
+      "university": "IIT Madras",
+      "year": "2024",
+      "state": "Tamil Nadu",
+      "district": "Chennai"
+    },
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 0,
+    "messages": [],
+    "passwordHash": "14ad739c97a973c915fba73872cc215c:4880c6d5cccf3df413c6d7e2dfbb94145bd0f10f9722c92826cecd46032de0ffc2fb6d72e5c661abd20f05c945e0e3a9873f4dfa1fe74bb7af3abf078c212edd",
+    "password": "123456",
+    "plan": "Free Plan",
+    "credits": 10,
+    "creditsSpent": 2
+  },
+  {
+    "id": "prof-usr-1794389835115-atwbm",
+    "name": "test 5",
+    "username": "test5",
+    "designation": "Faculty Member",
+    "shortRole": "Faculty Member",
+    "department": "",
+    "institution": "",
+    "location": "",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test5@gmail.com",
+    "phone": "+91 3456345637",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "2026-11-11",
+    "degree": "",
+    "degreeDetail": "",
+    "experienceYears": 0,
+    "institutionsCount": 0,
+    "researchInterests": [],
+    "about": "",
+    "stats": {
+      "experienceYears": 0,
+      "researchPapers": 0,
+      "achievements": 0,
+      "presentations": 0,
+      "projectsGrants": 0
+    },
+    "quickHighlights": [],
+    "recentAchievements": [],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "10th (SSLC)",
+        "specialization": "Secondary School",
+        "institution": "Government Higher Secondary School (State Board (SSLC))",
+        "year": "2010"
+      }
+    ],
+    "tenthInfo": {
+      "school": "Government Higher Secondary School",
+      "board": "State Board (SSLC)",
+      "year": "2010"
+    },
+    "workingInfo": {
+      "experienceYears": 0,
+      "institutionsCount": 0,
+      "experiences": []
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "",
+      "googleScholar": ""
+    },
+    "isConnected": false,
+    "connectionCount": 300,
+    "messages": [],
+    "passwordHash": "289f0725297531061b10eebd041f2f64:9e45ed9e507c80dd724a6e6b34e50eeb77cdfadab6844c7b092208e250baa14c9bbb34e817314b78a6595ff6ab9cef40c379d22fc82602690cbc873db3bb06f5",
+    "password": "123456",
+    "phoneVisibility": "blur",
+    "emailVisibility": "blur",
+    "privacySettings": {
+      "phoneVisibility": "blur",
+      "emailVisibility": "blur",
+      "publicVisibility": true,
+      "showContactDetails": true,
+      "allowDirectMessages": true
+    },
+    "plan": "Beginner Plan",
+    "credits": 50,
+    "creditsSpent": 10
+  },
+  {
+    "id": "prof-usr-1794380036537-ksv46",
+    "name": "test 4",
+    "username": "test4",
+    "designation": "Assistant Professor",
+    "shortRole": "Assistant Professor",
+    "department": "Department of Computer Science",
+    "institution": "Academic University",
+    "location": "test2",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test4@gmail.com",
+    "phone": "+91 9862525145",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "2026-11-11",
+    "officialAddress": "test2",
+    "degree": "BE",
+    "degreeDetail": "BE (CSE)",
+    "major": "CSE",
+    "experienceYears": 5,
+    "institutionsCount": 1,
+    "researchInterests": [
+      "Applied Academic Research",
+      "Artificial Intelligence",
+      "Advanced Educational Technologies"
+    ],
+    "about": "Academic educator and researcher at Academic University with strong dedication to higher education, curriculum innovation, and academic mentoring.",
+    "stats": {
+      "experienceYears": 5,
+      "researchPapers": 1,
+      "achievements": 1,
+      "presentations": 1,
+      "projectsGrants": 1
+    },
+    "quickHighlights": [
+      "Assistant Professor at Academic University",
+      "BE in Computer Science",
+      "Verified Academic Educator"
+    ],
+    "recentAchievements": [
+      {
+        "id": "ach-test4-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "Academic University",
+        "year": "2024"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "B.E.",
+        "specialization": "Computer Science and Engineering",
+        "institution": "Academic University",
+        "year": "2016"
+      }
+    ],
+    "workingInfo": {
+      "experienceYears": 5,
+      "institutionsCount": 1,
+      "experiences": [
+        {
+          "title": "Assistant Professor",
+          "institution": "Academic University",
+          "duration": "2020 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [
+      {
+        "id": "ach-test4-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "Academic University",
+        "year": "2024"
+      }
+    ],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Computational Approaches and Research Advances in Academic Studies",
+        "journal": "International Journal of Higher Education",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [
+      {
+        "sNo": 1,
+        "title": "Innovative Methodologies in Modern Higher Education",
+        "conference": "National Academic Conference",
+        "location": "Chennai",
+        "year": "2024"
+      }
+    ],
+    "projectsGrants": [
+      {
+        "title": "Academic Research and Development Grant",
+        "fundingAgency": "Institutional Research Fund – ₹5 Lakhs",
+        "amount": "₹5,00,000",
+        "duration": "(2023 – 2025)",
+        "type": "Campus"
+      }
+    ],
+    "photos": [
+      {
+        "id": "p-test4-1",
+        "title": "Academic Faculty Convocation",
+        "subtitle": "Academic University, 2024",
+        "imageUrl": "/assets/extracted/achieve_teaching.jpg"
+      }
+    ],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com",
+      "googleScholar": "https://scholar.google.com"
+    },
+    "isConnected": false,
+    "connectionCount": 120,
+    "messages": [],
+    "passwordHash": "c4fa82943e054606f758c234562482d5:6b4dd87fd533b522d2c74e73a0c0eb02ff9a9404a1b8cb3a164decdb510ac763c9e71cf8f781fba8003f4439a496068675524be66d6ea6a4054d8866235b97fe",
+    "password": "123456",
+    "phoneVisibility": "blur",
+    "emailVisibility": "blur",
+    "privacySettings": {
+      "phoneVisibility": "blur",
+      "emailVisibility": "blur",
+      "publicVisibility": true,
+      "showContactDetails": true,
+      "allowDirectMessages": true
+    },
+    "plan": "Free Plan",
+    "credits": 10,
+    "creditsSpent": 2
+  },
+  {
+    "id": "prof-usr-1794373617239-00jwp",
+    "name": "test 3",
+    "username": "test3",
+    "designation": "Assistant Professor",
+    "shortRole": "Assistant Professor",
+    "department": "Department of Computer Science & Engineering",
+    "institution": "sdfvb",
+    "location": "sdcvfs",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test3@gmail.com",
+    "phone": "+91 1233453426",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "2026-11-11",
+    "officialAddress": "sdcvfs",
+    "degree": "M.E.",
+    "degreeDetail": "M.E. (Computer Science & Engineering)",
+    "major": "CSE",
+    "experienceYears": 5,
+    "institutionsCount": 1,
+    "researchInterests": [
+      "Management & Business Studies",
+      "Artificial Intelligence",
+      "Advanced Educational Technologies"
+    ],
+    "about": "Academic educator and researcher at sdfvb with strong dedication to higher education, curriculum innovation, and academic mentoring.",
+    "stats": {
+      "experienceYears": 5,
+      "researchPapers": 1,
+      "achievements": 1,
+      "presentations": 1,
+      "projectsGrants": 1
+    },
+    "quickHighlights": [
+      "Assistant Professor at sdfvb",
+      "M.E. in Computer Science & Engineering",
+      "Verified Academic Educator"
+    ],
+    "recentAchievements": [
+      {
+        "id": "ach-test3-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "sdfvb",
+        "year": "2024"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "D.Eng.",
+        "specialization": "Management & Business Studies",
+        "institution": "dfvb, sdfvb",
+        "year": "Pursuing"
+      },
+      {
+        "sNo": 2,
+        "degree": "M.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "vsdfv, asdvf",
+        "year": "2019"
+      },
+      {
+        "sNo": 3,
+        "degree": "B.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "sdcvfs, zaxcvx",
+        "year": "2016"
+      }
+    ],
+    "ugInfo": {
+      "degree": "B.E.",
+      "major": "Computer Science & Engineering",
+      "college": "sdcvfs",
+      "university": "zaxcvx",
+      "year": "2016"
+    },
+    "pgInfo": {
+      "degree": "M.E.",
+      "major": "Computer Science & Engineering",
+      "college": "vsdfv",
+      "university": "asdvf",
+      "year": "2019"
+    },
+    "doctorateInfo": {
+      "status": "Pursuing",
+      "doctorateType": "D.Eng. (Doctor of Engineering)",
+      "major": "Management & Business Studies",
+      "college": "dfvb",
+      "university": "sdfvb"
+    },
+    "workingInfo": {
+      "experienceYears": 5,
+      "institutionsCount": 1,
+      "experiences": [
+        {
+          "title": "Assistant Professor",
+          "institution": "sdfvb",
+          "duration": "2020 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [
+      {
+        "id": "ach-test3-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "sdfvb",
+        "year": "2024"
+      }
+    ],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Computational Approaches and Research Advances in Computer Science & Engineering",
+        "journal": "International Journal of Higher Education",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [
+      {
+        "sNo": 1,
+        "title": "Innovative Methodologies in Modern Higher Education",
+        "conference": "National Academic Conference",
+        "location": "Chennai",
+        "year": "2024"
+      }
+    ],
+    "projectsGrants": [
+      {
+        "title": "Academic Research and Development Grant",
+        "fundingAgency": "Institutional Research Fund – ₹5 Lakhs",
+        "amount": "₹5,00,000",
+        "duration": "(2023 – 2025)",
+        "type": "Campus"
+      }
+    ],
+    "photos": [
+      {
+        "id": "p-test3-1",
+        "title": "Academic Faculty Convocation",
+        "subtitle": "sdfvb, 2024",
+        "imageUrl": "/assets/extracted/achieve_teaching.jpg"
+      }
+    ],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com",
+      "googleScholar": "https://scholar.google.com"
+    },
+    "isConnected": false,
+    "connectionCount": 120,
+    "messages": [],
+    "passwordHash": "09ec1853f38eef06783251ecbb6028ca:5dc9f7f575159b71547e78848d2cc78054c0fbb77a35f368c0cd68d5f1b3ded48ad42dac735227d4160d7ae1fd66eb025676debfadf1597d10bebfe40c22bbbf",
+    "password": "123456",
+    "plan": "Pro Plan",
+    "credits": 200,
+    "creditsSpent": 25
+  },
+  {
+    "id": "prof-usr-1794372268656-e6w1y",
+    "name": "test 2",
+    "username": "test2",
+    "designation": "Assistant Professor",
+    "shortRole": "Assistant Professor",
+    "department": "Department of Computer Science & Engineering",
+    "institution": "test2",
+    "location": "test2",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test2@gmail.com",
+    "phone": "+91 9862525192",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Female",
+    "maritalStatus": "Single",
+    "dob": "2005-12-30",
+    "officialAddress": "test2",
+    "degree": "M.E.",
+    "degreeDetail": "M.E. (Computer Science & Engineering)",
+    "major": "CSE",
+    "experienceYears": 5,
+    "institutionsCount": 1,
+    "researchInterests": [
+      "Management & Business Studies",
+      "Artificial Intelligence",
+      "Advanced Educational Technologies"
+    ],
+    "about": "Academic educator and researcher at test2 with strong dedication to higher education, curriculum innovation, and academic mentoring.",
+    "stats": {
+      "experienceYears": 5,
+      "researchPapers": 15,
+      "achievements": 4,
+      "presentations": 8,
+      "projectsGrants": 3
+    },
+    "quickHighlights": [
+      "Faculty Member at test2",
+      "M.E. in Computer Science & Engineering",
+      "Verified Academic Educator"
+    ],
+    "recentAchievements": [
+      {
+        "id": "ach-test2-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "test2, 2024",
+        "year": "2024",
+        "image": "/assets/extracted/achieve_researcher.jpg"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "Ph.D.",
+        "specialization": "Management & Business Studies",
+        "institution": "test2, test2",
+        "year": "Pursuing"
+      },
+      {
+        "sNo": 2,
+        "degree": "M.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "test2, test2",
+        "year": "2019"
+      },
+      {
+        "sNo": 3,
+        "degree": "B.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "test2, test2",
+        "year": "2016"
+      }
+    ],
+    "ugInfo": {
+      "degree": "B.E.",
+      "major": "Computer Science & Engineering",
+      "college": "test2",
+      "university": "test2",
+      "year": "2016"
+    },
+    "pgInfo": {
+      "degree": "M.E.",
+      "major": "Computer Science & Engineering",
+      "college": "test2",
+      "university": "test2",
+      "year": "2019"
+    },
+    "doctorateInfo": {
+      "status": "Pursuing",
+      "doctorateType": "Ph.D. (Doctor of Philosophy)",
+      "major": "Management & Business Studies",
+      "college": "test2",
+      "university": "test2"
+    },
+    "workingInfo": {
+      "experienceYears": 5,
+      "institutionsCount": 1,
+      "experiences": [
+        {
+          "title": "Assistant Professor",
+          "institution": "test2",
+          "duration": "2020 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [
+      {
+        "id": "ach-test2-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "test2",
+        "year": "2024"
+      }
+    ],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Computational Approaches and Research Advances in Computer Science & Engineering",
+        "journal": "International Journal of Higher Education",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [
+      {
+        "sNo": 1,
+        "title": "Innovative Methodologies in Modern Higher Education",
+        "conference": "National Academic Conference",
+        "location": "Chennai",
+        "year": "2024"
+      }
+    ],
+    "projectsGrants": [
+      {
+        "title": "Academic Research and Development Grant",
+        "fundingAgency": "Institutional Research Fund – ₹5 Lakhs",
+        "amount": "₹5,00,000",
+        "duration": "(2023 – 2025)",
+        "type": "Campus"
+      }
+    ],
+    "photos": [
+      {
+        "id": "p-test2-1",
+        "title": "Academic Faculty Convocation",
+        "subtitle": "test2, 2024",
+        "imageUrl": "/assets/extracted/achieve_teaching.jpg"
+      }
+    ],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com",
+      "googleScholar": "https://scholar.google.com"
+    },
+    "isConnected": false,
+    "connectionCount": 120,
+    "messages": [],
+    "passwordHash": "7edb93c27d3ce2b4f5ea283bb41a4d03:8d45abbf675f8cb7de94e872b7dae52b2d5b23034f7a1d43b46916ab4aeb482b00713471ac147e9da6efbe7e8f6ed58e4e5ff2abb8f464619d9783e57704233b",
+    "password": "123456",
+    "plan": "Free Plan",
+    "credits": 10,
+    "creditsSpent": 2
+  },
+  {
+    "id": "prof-usr-1794372000769-8q0hb",
+    "name": "test 1",
+    "username": "test1",
+    "designation": "Professor",
+    "shortRole": "Professor",
+    "department": "Department of Computer Science & Engineering",
+    "institution": "University",
+    "location": "test College",
+    "avatar": "/assets/extracted/prof_academic_portrait.jpg",
+    "email": "test1@gmail.com",
+    "phone": "+91 9862525191",
+    "countryCode": "+91",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "maritalStatus": "Single",
+    "dob": "2005-12-31",
+    "officialAddress": "test College",
+    "degree": "PhD",
+    "degreeDetail": "PhD (Computer Science & Engineering)",
+    "major": "CSE",
+    "experienceYears": 10,
+    "institutionsCount": 1,
+    "researchInterests": [
+      "Management & Business Studies",
+      "Artificial Intelligence",
+      "Advanced Educational Technologies"
+    ],
+    "about": "Academic educator and researcher at University with strong dedication to higher education, curriculum innovation, and academic mentoring.",
+    "stats": {
+      "experienceYears": 10,
+      "researchPapers": 15,
+      "achievements": 4,
+      "presentations": 8,
+      "projectsGrants": 3
+    },
+    "quickHighlights": [
+      "Professor at University",
+      "PhD in Computer Science & Engineering",
+      "Verified Academic Educator"
+    ],
+    "recentAchievements": [
+      {
+        "id": "ach-test1-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "University, 2024",
+        "year": "2024",
+        "image": "/assets/extracted/achieve_researcher.jpg"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "Ph.D.",
+        "specialization": "Management & Business Studies",
+        "institution": "College, University",
+        "year": "2023"
+      },
+      {
+        "sNo": 2,
+        "degree": "M.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "test college, test university",
+        "year": "2019"
+      },
+      {
+        "sNo": 3,
+        "degree": "B.E.",
+        "specialization": "Computer Science & Engineering",
+        "institution": "test College, test University",
+        "year": "2016"
+      }
+    ],
+    "ugInfo": {
+      "degree": "B.E.",
+      "major": "Computer Science & Engineering",
+      "college": "test College",
+      "university": "test University",
+      "year": "2016"
+    },
+    "pgInfo": {
+      "degree": "M.E.",
+      "major": "Computer Science & Engineering",
+      "college": "test college",
+      "university": "test university",
+      "year": "2019"
+    },
+    "doctorateInfo": {
+      "status": "Completed",
+      "doctorateType": "Ph.D. (Doctor of Philosophy)",
+      "major": "Management & Business Studies",
+      "college": "College",
+      "university": "University",
+      "year": "2023"
+    },
+    "workingInfo": {
+      "experienceYears": 10,
+      "institutionsCount": 1,
+      "experiences": [
+        {
+          "title": "Professor",
+          "institution": "University",
+          "duration": "2020 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [
+      {
+        "id": "ach-test1-1",
+        "title": "Outstanding Academic Achievement Award",
+        "issuer": "University",
+        "year": "2024"
+      }
+    ],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Computational Approaches and Research Advances in Computer Science & Engineering",
+        "journal": "International Journal of Higher Education",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [
+      {
+        "sNo": 1,
+        "title": "Innovative Methodologies in Modern Higher Education",
+        "conference": "National Academic Conference",
+        "location": "Chennai",
+        "year": "2024"
+      }
+    ],
+    "projectsGrants": [
+      {
+        "title": "Academic Research and Development Grant",
+        "fundingAgency": "Institutional Research Fund – ₹5 Lakhs",
+        "amount": "₹5,00,000",
+        "duration": "(2023 – 2025)",
+        "type": "Campus"
+      }
+    ],
+    "photos": [
+      {
+        "id": "p-test1-1",
+        "title": "Academic Faculty Convocation",
+        "subtitle": "University, 2024",
+        "imageUrl": "/assets/extracted/achieve_teaching.jpg"
+      }
+    ],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com",
+      "googleScholar": "https://scholar.google.com"
+    },
+    "isConnected": false,
+    "connectionCount": 120,
+    "messages": [],
+    "passwordHash": "0a2ecc529d7134a788c5df9ee63f440e:f34177b106079dbc3db6deb74add2ffdec4bf0941dd4c481f10aa4625e84b8df1d63248669fd6dc155d6feb13cad57251b83c9e7036cb8a9dccec6b8ec65e27a",
+    "password": "123456",
+    "plan": "Beginner Plan",
+    "credits": 50,
+    "creditsSpent": 10
+  }
+]

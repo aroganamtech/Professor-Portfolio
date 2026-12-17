@@ -1,0 +1,17 @@
+{
+  "name": "professor-portfolio-functions",
+  "version": "1.0.0",
+  "description": "Firebase Cloud Functions backend for Professor Portfolio",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.0.0",
+    "express": "^4.21.2",
+    "firebase": "^13.5.0",
+    "dotenv": "^17.2.3",
+    "nodemailer": "^10.3.1"
+  }
+}

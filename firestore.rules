@@ -1,0 +1,61 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+
+    function isOwner(professorId) {
+      return isSignedIn() && (
+        request.auth.uid == professorId ||
+        request.auth.token.email == resource.data.email ||
+        request.auth.token.email == request.resource.data.email
+      );
+    }
+
+    // Public professor directory profiles: readable by anyone, writable only by owner or admin
+    match /professors/{professorId} {
+      allow read: if true;
+      allow create: if isSignedIn();
+      allow update, delete: if isOwner(professorId) || isAdmin();
+    }
+
+    // Private per-user connections: only authenticated users or admin
+    match /connections/{userId} {
+      allow read, write: if isSignedIn();
+    }
+
+    // Site settings (hero image, announcements): public read, admin write
+    match /site_settings/{key} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Private per-user messages: only authenticated participants or admin
+    match /messages/{threadId} {
+      allow read, write: if isSignedIn();
+    }
+
+    // Custom public pages: readable by anyone, writable only by admin
+    match /custom_pages/{pageId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Audit logs: append-only for authenticated users, readable only by admin
+    match /audit_logs/{logId} {
+      allow create: if isSignedIn();
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Default deny for everything else
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

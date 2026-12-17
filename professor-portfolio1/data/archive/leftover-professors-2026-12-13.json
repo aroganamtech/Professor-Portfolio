@@ -1,0 +1,295 @@
+[
+  {
+    "id": "dr-senthil-kumar",
+    "name": "Dr. K. Senthil Kumar",
+    "designation": "Professor",
+    "shortRole": "Professor",
+    "department": "Department of Electronics and Communication",
+    "institution": "IIT Madras",
+    "location": "Chennai, Tamil Nadu",
+    "avatar": "/assets/extracted/prof_senthil.jpg",
+    "email": "senthil.k@iitm.ac.in",
+    "phone": "+91 94441 23456",
+    "languages": [
+      "Tamil",
+      "English"
+    ],
+    "gender": "Male",
+    "degree": "PhD",
+    "degreeDetail": "PhD (ECE)",
+    "major": "ECE",
+    "experienceYears": 18,
+    "institutionsCount": 2,
+    "researchInterests": [
+      "VLSI Design",
+      "Embedded Systems",
+      "Signal Processing"
+    ],
+    "about": "Professor of Electronics & Communication with 18 years of pioneering work in high-speed VLSI signal processing architectures at IIT Madras.",
+    "stats": {
+      "experienceYears": 18,
+      "researchPapers": 52,
+      "achievements": 6,
+      "presentations": 30,
+      "projectsGrants": 8
+    },
+    "quickHighlights": [
+      "Professor at IIT Madras with 18+ Years Experience",
+      "PhD in Electronics and Communication",
+      "52+ Research Papers in IEEE Journals"
+    ],
+    "recentAchievements": [
+      {
+        "id": "sk-1",
+        "title": "Outstanding Faculty Award",
+        "issuer": "IIT Madras, 2023",
+        "year": "2023",
+        "image": "/assets/extracted/achieve_researcher.jpg"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "PhD",
+        "specialization": "VLSI Architectures",
+        "institution": "IIT Madras",
+        "year": "2010"
+      }
+    ],
+    "workingInfo": {
+      "experienceYears": 18,
+      "institutionsCount": 2,
+      "experiences": [
+        {
+          "title": "Professor",
+          "institution": "IIT Madras",
+          "duration": "2016 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [
+      {
+        "id": "sk-a1",
+        "title": "Outstanding Faculty Award",
+        "issuer": "IIT Madras, 2023",
+        "year": "2023"
+      }
+    ],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Low Power Hardware Accelerators for Edge Computing",
+        "journal": "IEEE Transactions on VLSI Systems",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [
+      {
+        "sNo": 1,
+        "title": "Next-Generation VLSI Circuit Design for Edge AI",
+        "conference": "VLSI Design Conference",
+        "location": "Kolkata",
+        "year": "2024"
+      }
+    ],
+    "projectsGrants": [
+      {
+        "title": "Energy Efficient VLSI Processors for Autonomous Drones",
+        "fundingAgency": "DRDO – ₹24 Lakhs",
+        "amount": "₹24,00,000",
+        "duration": "(2023 – 2025)",
+        "type": "AI"
+      }
+    ],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com",
+      "googleScholar": "https://scholar.google.com"
+    },
+    "isConnected": false,
+    "connectionCount": 410,
+    "messages": [],
+    "plan": "Pro Plan",
+    "credits": 200,
+    "creditsSpent": 25
+  },
+  {
+    "id": "dr-latha-devi",
+    "name": "Dr. Latha Devi",
+    "designation": "Associate Professor",
+    "shortRole": "Associate Professor",
+    "department": "Department of Electrical and Electronics Engineering",
+    "institution": "PSG Tech Coimbatore",
+    "location": "Coimbatore, Tamil Nadu",
+    "avatar": "/assets/extracted/prof_latha.jpg",
+    "email": "lathadevi@psgtech.ac.in",
+    "phone": "+91 94442 34567",
+    "languages": [
+      "Tamil",
+      "English",
+      "Telugu"
+    ],
+    "gender": "Female",
+    "degree": "PhD",
+    "degreeDetail": "PhD (EEE)",
+    "major": "EEE",
+    "experienceYears": 13,
+    "institutionsCount": 2,
+    "researchInterests": [
+      "Renewable Energy",
+      "Smart Grids",
+      "Power Electronics"
+    ],
+    "about": "Associate Professor at PSG Tech specializing in solar photovoltaic integration, microgrids, and smart energy distribution systems.",
+    "stats": {
+      "experienceYears": 13,
+      "researchPapers": 38,
+      "achievements": 5,
+      "presentations": 22,
+      "projectsGrants": 6
+    },
+    "quickHighlights": [
+      "Associate Professor at PSG Tech",
+      "PhD in Electrical & Electronics",
+      "38+ Research Publications"
+    ],
+    "recentAchievements": [
+      {
+        "id": "ld-1",
+        "title": "Women in Engineering Award",
+        "issuer": "IEEE Madras Section, 2023",
+        "year": "2023",
+        "image": "/assets/extracted/achieve_teaching.jpg"
+      }
+    ],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "PhD",
+        "specialization": "Power Systems",
+        "institution": "PSG College of Technology",
+        "year": "2016"
+      }
+    ],
+    "workingInfo": {
+      "experienceYears": 13,
+      "institutionsCount": 2,
+      "experiences": [
+        {
+          "title": "Associate Professor",
+          "institution": "PSG Tech",
+          "duration": "2018 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [],
+    "researchPapers": [
+      {
+        "sNo": 1,
+        "title": "Optimal Power Flow in Hybrid Solar-Wind Microgrids",
+        "journal": "IEEE Transactions on Smart Grid",
+        "year": "2024"
+      }
+    ],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com"
+    },
+    "isConnected": false,
+    "connectionCount": 280,
+    "messages": [],
+    "plan": "Beginner Plan",
+    "credits": 50,
+    "creditsSpent": 10
+  },
+  {
+    "id": "prof-aravind-s",
+    "name": "Prof. Aravind S",
+    "designation": "Assistant Professor",
+    "shortRole": "Assistant Professor",
+    "department": "Department of Computer Science and Engineering",
+    "institution": "VIT Vellore",
+    "location": "Vellore, Tamil Nadu",
+    "avatar": "/assets/extracted/prof_aravind.jpg",
+    "email": "aravind.s@vit.ac.in",
+    "phone": "+91 94443 45678",
+    "languages": [
+      "Tamil",
+      "English",
+      "Hindi"
+    ],
+    "gender": "Male",
+    "degree": "B.Tech",
+    "degreeDetail": "B.Tech (CSE)",
+    "major": "CSE",
+    "experienceYears": 6,
+    "institutionsCount": 1,
+    "researchInterests": [
+      "Cloud Computing",
+      "Cybersecurity",
+      "DevOps & Distributed Systems"
+    ],
+    "about": "Assistant Professor passionate about practical cloud systems architecture, cybersecurity protocols, and open-source computing.",
+    "stats": {
+      "experienceYears": 6,
+      "researchPapers": 14,
+      "achievements": 3,
+      "presentations": 10,
+      "projectsGrants": 3
+    },
+    "quickHighlights": [
+      "Assistant Professor at VIT Vellore",
+      "Author of 14+ International Publications"
+    ],
+    "recentAchievements": [],
+    "degreeInfo": [
+      {
+        "sNo": 1,
+        "degree": "B.Tech",
+        "specialization": "Computer Science and Engineering",
+        "institution": "VIT University",
+        "year": "2016"
+      }
+    ],
+    "workingInfo": {
+      "experienceYears": 6,
+      "institutionsCount": 1,
+      "experiences": [
+        {
+          "title": "Assistant Professor",
+          "institution": "VIT Vellore",
+          "duration": "2019 – Present",
+          "isCurrent": true
+        }
+      ]
+    },
+    "achievements": [],
+    "researchPapers": [],
+    "paperPresentations": [],
+    "projectsGrants": [],
+    "photos": [],
+    "socialProfiles": {
+      "linkedin": "https://linkedin.com"
+    },
+    "isConnected": false,
+    "connectionCount": 195,
+    "messages": [],
+    "plan": "Pro Plan",
+    "credits": 200,
+    "creditsSpent": 25
+  },
+  {
+    "credits": 49,
+    "updatedAt": {
+      "type": "firestore/timestamp/1.0",
+      "seconds": 1796996863,
+      "nanoseconds": 164000000
+    },
+    "plan": "Free Plan",
+    "creditsSpent": 2
+  }
+]

@@ -1,0 +1,1031 @@
+@import "tailwindcss";
+
+@layer base {
+  body,
+  button,
+  nav,
+  input,
+  select,
+  textarea {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: #FAF9FC;
+    color: #403047;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* ========================================================
+   NEUMORPHISM (SOFT UI) DESIGN SYSTEM
+   Updated Brand Colors:
+   - Primary Purple: #4c1d95
+   - Dusty Pink: #4c1d95
+   - Soft Lavender (Cards): #EDE5F5
+   - Light Pink (Wells): #FDF5FA
+   - Main Background: #FFFFFF
+   - Text: #302342
+   ======================================================== */
+
+:root {
+  --neu-bg: #ffffff;
+  --neu-shadow-dark: rgba(163, 177, 198, 0.25);
+  --neu-shadow-darker: rgba(163, 177, 198, 0.35);
+  --neu-shadow-light: #ffffff;
+  --neu-pink-dark: rgba(163, 177, 198, 0.25);
+  --neu-pink-light: #ffffff;
+  --brand-purple: #4c1d95;
+  --brand-pink: #4c1d95;
+  --grad-purple-pink: linear-gradient(115deg, #4c1d95 0%, #4c1d95 50%, #4c1d95 100%);
+}
+
+/* Neumorphic Raised (Extruded) Pure White Surfaces */
+.neu-raised {
+  background-color: #ffffff;
+  box-shadow: 6px 6px 14px var(--neu-shadow-dark), -6px -6px 14px var(--neu-shadow-light) !important;
+  border: 1px solid rgba(226, 232, 240, 0.7) !important;
+}
+
+.neu-raised-sm {
+  background-color: #ffffff;
+  box-shadow: 4px 4px 10px var(--neu-shadow-dark), -4px -4px 10px var(--neu-shadow-light) !important;
+  border: 1px solid rgba(226, 232, 240, 0.7) !important;
+}
+
+.neu-raised-lg {
+  background-color: #ffffff;
+  box-shadow: 10px 10px 24px var(--neu-shadow-darker), -10px -10px 24px var(--neu-shadow-light) !important;
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+}
+
+.neu-raised-hover {
+  transition: none !important;
+}
+
+.neu-raised-hover:hover {
+  box-shadow: 8px 8px 18px var(--neu-shadow-darker), -8px -8px 18px var(--neu-shadow-light) !important;
+}
+
+/* Neumorphic Inset (Sunken / Debossed / Pressed) Pure White Surfaces */
+.neu-inset {
+  background-color: #f8fafc !important;
+  box-shadow: inset 3px 3px 7px var(--neu-shadow-dark), inset -3px -3px 7px var(--neu-shadow-light) !important;
+  border: 1px solid rgba(226, 232, 240, 0.6) !important;
+}
+
+.neu-inset-sm {
+  box-shadow: inset 2px 2px 5px var(--neu-shadow-dark), inset -2px -2px 5px var(--neu-shadow-light) !important;
+}
+
+/* ========================================================
+   PRIMARY ACTION BUTTON SYSTEM - UPDATED PURPLE TO PINK
+   ======================================================== */
+
+@keyframes purplePinkGradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes purplePinkButtonGlow {
+
+  0%,
+  100% {
+    box-shadow: 0 4px 16px rgba(118, 82, 168, 0.3), 0 2px 10px rgba(223, 166, 202, 0.3), -2px -2px 10px rgba(255, 255, 255, 0.6);
+    transform: translateY(0);
+  }
+
+  50% {
+    box-shadow: 0 7px 24px rgba(118, 82, 168, 0.45), 0 4px 18px rgba(223, 166, 202, 0.4), -3px -3px 14px rgba(237, 229, 245, 0.6);
+    transform: translateY(-0.8px);
+  }
+}
+
+@keyframes purplePinkShineSweep {
+  0% {
+    left: -130%;
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.75;
+  }
+
+  50% {
+    left: 130%;
+    opacity: 0.75;
+  }
+
+  100% {
+    left: 130%;
+    opacity: 0;
+  }
+}
+
+/* Neumorphic Interactive Buttons - Primary Purple to Dusty Pink */
+.neu-btn-primary,
+button.bg-\[\#4c1d95\],
+button.bg-\[\#4c1d95\],
+button.bg-\[\#4c1d95\],
+button[class*="bg-[#4c1d95]"],
+button[class*="bg-[#4c1d95]"],
+button[class*="neu-btn-primary"],
+a.neu-btn-primary,
+a[class*="bg-[#4c1d95]"],
+a[class*="neu-btn-primary"],
+.btn-pink,
+.btn-purple-pink {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #403047 !important;
+  box-shadow: 6px 6px 14px rgba(163, 177, 198, 0.25), -6px -6px 14px #ffffff !important;
+  border: 1px solid rgba(226, 232, 240, 0.85) !important;
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Light glossy sweep passing through on hover */
+.neu-btn-primary::after,
+button.bg-\[\#4c1d95\]::after,
+button.bg-\[\#4c1d95\]::after,
+button.bg-\[\#4c1d95\]::after,
+button[class*="bg-[#4c1d95]"]::after,
+button[class*="bg-[#4c1d95]"]::after,
+button[class*="neu-btn-primary"]::after,
+a.neu-btn-primary::after,
+a[class*="bg-[#4c1d95]"]::after,
+a[class*="neu-btn-primary"]::after,
+.btn-pink::after,
+.btn-purple-pink::after {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: -130%;
+  width: 65%;
+  height: 220%;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.55) 50%,
+      transparent 100%);
+  transform: rotate(25deg);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.neu-btn-primary:hover::after,
+button.bg-\[\#4c1d95\]:hover::after,
+button.bg-\[\#4c1d95\]:hover::after,
+button.bg-\[\#4c1d95\]:hover::after,
+button[class*="bg-[#4c1d95]"]:hover::after,
+button[class*="bg-[#4c1d95]"]:hover::after,
+button[class*="neu-btn-primary"]:hover::after,
+a.neu-btn-primary:hover::after,
+a[class*="bg-[#4c1d95]"]:hover::after,
+a[class*="neu-btn-primary"]:hover::after,
+.btn-pink:hover::after,
+.btn-purple-pink:hover::after {
+  animation: none !important;
+}
+
+.neu-btn-primary:hover,
+button.bg-\[\#4c1d95\]:hover,
+button.bg-\[\#4c1d95\]:hover,
+button.bg-\[\#4c1d95\]:hover,
+button[class*="bg-[#4c1d95]"]:hover,
+button[class*="bg-[#4c1d95]"]:hover,
+button[class*="neu-btn-primary"]:hover,
+a.neu-btn-primary:hover,
+a[class*="bg-[#4c1d95]"]:hover,
+a[class*="neu-btn-primary"]:hover,
+.btn-pink:hover,
+.btn-purple-pink:hover {
+  transform: translateY(-2.5px) scale(1.028) !important;
+  background-position: 100% 50% !important;
+  box-shadow: 0 10px 26px rgba(118, 82, 168, 0.4), 0 4px 16px rgba(223, 166, 202, 0.35), -3px -3px 12px rgba(255, 255, 255, 0.85) !important;
+  filter: brightness(1.03);
+}
+
+.neu-btn-primary:active,
+button.bg-\[\#4c1d95\]:active,
+button.bg-\[\#4c1d95\]:active,
+button.bg-\[\#4c1d95\]:active,
+button[class*="bg-[#4c1d95]"]:active,
+button[class*="bg-[#4c1d95]"]:active,
+button[class*="neu-btn-primary"]:active,
+a.neu-btn-primary:active,
+a[class*="bg-[#4c1d95]"]:active,
+a[class*="neu-btn-primary"]:active,
+.btn-pink:active,
+.btn-purple-pink:active {
+  transform: translateY(1.5px) scale(0.975) !important;
+  box-shadow: inset 3px 3px 8px rgba(118, 82, 168, 0.4), inset -2px -2px 6px rgba(223, 166, 202, 0.3) !important;
+}
+
+/* Keep icons steady inside buttons (no jump or rotation on hover) */
+.neu-btn-primary:hover svg,
+button[class*="neu-btn-primary"]:hover svg,
+a.neu-btn-primary:hover svg,
+.neu-btn-secondary:hover svg {
+  transform: none !important;
+  transition: color 0.15s ease !important;
+}
+
+/* Directory Search Button lock-in (prevent glow/hover translateY displacement) */
+.directory-search-btn,
+button.directory-search-btn {
+  top: 5px !important;
+  bottom: 5px !important;
+  right: 6px !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.directory-search-btn:hover,
+button.directory-search-btn:hover {
+  top: 5px !important;
+  bottom: 5px !important;
+  right: 6px !important;
+  transform: none !important;
+  filter: brightness(1.08) !important;
+  box-shadow: 0 4px 16px rgba(118, 82, 168, 0.4), 0 2px 10px rgba(223, 166, 202, 0.35) !important;
+}
+
+.directory-search-btn:active,
+button.directory-search-btn:active {
+  top: 5px !important;
+  bottom: 5px !important;
+  right: 6px !important;
+  transform: none !important;
+  filter: brightness(0.95) !important;
+}
+
+.neu-btn-secondary {
+  background-color: #EDE5F5 !important;
+  color: #302342 !important;
+  box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light) !important;
+  border: 1px solid rgba(255, 255, 255, 0.9) !important;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.neu-btn-secondary:hover {
+  background: linear-gradient(135deg, #FDF5FA 0%, #EDE5F5 100%) !important;
+  color: #4c1d95 !important;
+  border-color: rgba(166, 133, 212, 0.45) !important;
+  transform: translateY(-1.5px) scale(1.015);
+  box-shadow: 0 6px 18px rgba(118, 82, 168, 0.15), 0 2px 10px rgba(223, 166, 202, 0.15), -4px -4px 14px var(--neu-shadow-light) !important;
+}
+
+.neu-btn-secondary:hover svg {
+  color: #4c1d95;
+  transform: scale(1.12);
+  transition: transform 0.2s ease;
+}
+
+.neu-btn-secondary:active {
+  transform: translateY(1px) scale(0.985);
+  box-shadow: inset 2px 2px 5px rgba(118, 82, 168, 0.25), inset -2px -2px 5px var(--neu-shadow-light) !important;
+}
+
+/* Neumorphic Icon Container */
+.neu-icon {
+  box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background-color: #ffffff;
+}
+
+.neu-icon-pink,
+.neu-icon-purple-pink {
+  box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  background: linear-gradient(135deg, #ffffff 0%, #fde4f0 100%);
+}
+
+.neu-icon-inset {
+  box-shadow: inset 2px 2px 5px var(--neu-shadow-dark), inset -2px -2px 5px var(--neu-shadow-light);
+  background-color: #ffffff;
+}
+
+/* Neumorphic Badges & Pills */
+.neu-pill {
+  box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  background: linear-gradient(135deg, #f5ebff 0%, #fdecf4 100%);
+}
+
+/* Neumorphic Header & Navbar */
+.neu-navbar {
+  background: rgba(255, 255, 255, 0.92) !important;
+  backdrop-filter: blur(12px) !important;
+  box-shadow: 0 6px 20px rgba(216, 176, 198, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(255, 255, 255, 0.7) !important;
+  border-bottom: 1px solid rgba(246, 214, 228, 0.5) !important;
+}
+
+/* Global input / select / textarea neumorphic inset styling */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  background-color: #ffffff !important;
+  box-shadow: inset 2.5px 2.5px 6px rgba(216, 176, 198, 0.35), inset -2.5px -2.5px 6px rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(246, 214, 228, 0.8) !important;
+  transition: all 0.2s ease !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #817687 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  background-color: #ffffff !important;
+  box-shadow: inset 2px 2px 5px rgba(109, 40, 217, 0.18), inset -2px -2px 5px rgba(255, 255, 255, 0.95), 0 0 0 3px rgba(109, 40, 217, 0.16) !important;
+  border-color: #403047 !important;
+  outline: none !important;
+}
+
+/* Custom scrollbar with purple-to-pink gradient thumb */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf2f7;
+  box-shadow: inset 1px 1px 3px rgba(195, 160, 185, 0.25);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c084fc 0%, #403047 100%);
+  border-radius: 9999px;
+  box-shadow: 1px 1px 4px rgba(109, 40, 217, 0.3), inset 1px 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #403047 0%, #4c1d95 100%);
+}
+
+/* Neumorphic Global Card and Surface Enhancements */
+.bg-white.rounded-2xl,
+.bg-white.rounded-3xl,
+.bg-white.rounded-xl {
+  box-shadow: 6px 6px 16px rgba(216, 176, 198, 0.38), -6px -6px 16px rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+/* Modals & Dialogs Neumorphic Depth */
+.fixed .bg-white.rounded-3xl,
+.fixed .bg-white.rounded-2xl {
+  box-shadow: 12px 12px 32px rgba(195, 145, 172, 0.5), -12px -12px 32px rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Inner wells and soft cards */
+.rounded-xl.bg-\[\#fff7fa\],
+.rounded-2xl.bg-\[\#fff7fa\],
+.rounded-xl.bg-\[\#ffffff\],
+.rounded-2xl.bg-\[\#ffffff\] {
+  box-shadow: inset 2px 2px 5px rgba(216, 176, 198, 0.25), inset -2px -2px 5px rgba(255, 255, 255, 0.9);
+}
+
+/* ========================================================
+   ANIMATED EDUCATION LOGO
+   ======================================================== */
+
+.animated-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  animation: logoEntrance 1s ease-out forwards;
+}
+
+.animated-logo-container::before {
+  content: "";
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  background: #e6007e;
+  filter: blur(20px);
+  opacity: 0.14;
+  z-index: 0;
+  border-radius: 50%;
+  animation: glowPulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.animated-logo {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  position: relative;
+  z-index: 1;
+  animation: floating 3s ease-in-out infinite;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.animated-logo-container:hover .animated-logo,
+.group:hover .animated-logo {
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 10px rgba(230, 0, 126, 0.45));
+}
+
+.logo-cap {
+  transform-origin: 100px 65px;
+  animation: capTilt 5s ease-in-out infinite;
+}
+
+.logo-book {
+  transform-origin: 100px 145px;
+  animation: bookMovement 3s ease-in-out infinite;
+}
+
+@keyframes logoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+
+  70% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes floating {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes capTilt {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes bookMovement {
+
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  50% {
+    transform: scaleY(1.035);
+  }
+}
+
+@keyframes glowPulse {
+
+  0%,
+  100% {
+    opacity: 0.08;
+    transform: scale(0.9);
+  }
+
+  50% {
+    opacity: 0.22;
+    transform: scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .animated-logo-container,
+  .animated-logo,
+  .logo-cap,
+  .logo-book,
+  .animated-logo-container::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.brand-pink-gradient,
+.brand-purple-pink-gradient,
+.bg-gradient-purple-pink {
+  background: linear-gradient(115deg, #403047 0%, #c084fc 25%, #403047 50%, #403047 75%, #403047 100%) !important;
+}
+
+.text-gradient-purple-pink {
+  background: linear-gradient(115deg, #403047 0%, #c084fc 25%, #403047 50%, #403047 75%, #403047 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gradient-purple-pink {
+  border-image: linear-gradient(115deg, #403047, #403047) 1;
+}
+
+.brand-hero-gradient {
+  background: radial-gradient(circle at 85% 30%, rgba(254, 215, 233, 0.7) 0%, rgba(254, 240, 246, 0.4) 45%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+.banner-pink-gradient {
+  background: linear-gradient(90deg, #ffeef6 0%, #fff7fb 60%, #ffe9f2 100%);
+}
+
+/* Smooth floating animations for photo showcases */
+@keyframes floatSlow {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-9px) rotate(0.6deg);
+  }
+}
+
+@keyframes floatReverse {
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(9px) rotate(-0.6deg);
+  }
+}
+
+@keyframes floatMiniBadge {
+
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+
+  50% {
+    transform: translateY(-6px) scale(1.03);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 6.5s ease-in-out infinite;
+}
+
+.animate-float-mini {
+  animation: floatMiniBadge 4s ease-in-out infinite;
+}
+
+/* ========================================================
+   DEEP MOBILE OPTIMIZATIONS
+   - Prevents horizontal overflow & viewport shifting
+   - Eliminates iOS tap delays and highlights
+   - Prevents unwanted iOS auto-zoom on inputs (< 16px)
+   - Smooth momentum scrolling for horizontal containers
+   - Safe-area insets for modern mobile displays with notches
+   ======================================================== */
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100vw;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Touch manipulation optimization (removes 300ms tap delay) */
+button,
+a,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
+
+/* Momentum scrolling for all horizontal scroll sections */
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+/* Hide scrollbars on mobile while keeping scrollable */
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+}
+
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+/* iOS Safari form zoom prevention on devices <= 768px */
+@media screen and (max-width: 768px) {
+
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="search"],
+  input[type="tel"],
+  input[type="url"],
+  input[type="number"],
+  select,
+  textarea {
+    font-size: 16px !important;
+    min-height: 44px;
+  }
+
+  /* Safe area padding */
+  body {
+    padding-bottom: max(env(safe-area-inset-bottom), 12px);
+  }
+
+  header.neu-navbar {
+    padding-top: max(env(safe-area-inset-top), 0px);
+  }
+}
+
+/* Disable all animations and transitions globally */
+*,
+*::before,
+*::after {
+  animation: none !important;
+  animation-duration: 0s !important;
+  transition: none !important;
+  transition-duration: 0s !important;
+  scroll-behavior: auto !important;
+}
+
+/* ========================================================
+   CLASSIC ACADEMIC SAAS DESIGN SYSTEM (Pink & Purple)
+   Zero Neumorphism • Flat Surfaces • 1px #EAE6ED Borders
+   ======================================================== */
+:root {
+  --color-primary: #54258A;
+  --color-secondary: #7650A8;
+  --color-accent-pink: #D982AA;
+  --color-light-pink: #FCEEF4;
+  --color-light-lavender: #F2EDF8;
+  --color-bg-main: #FAF9FC;
+  --color-bg-card: #FFFFFF;
+  --color-text-primary: #403047;
+  --color-text-secondary: #625568;
+  --color-text-muted: #817687;
+  --color-border: #EAE6ED;
+  --color-input-border: #D1D5DB;
+  --color-success: #16865D;
+  --color-error: #D94B62;
+}
+
+body {
+  background-color: #FAF9FC !important;
+  color: #403047 !important;
+}
+
+/* Cards & Containers: Flat White + 1px #EAE6ED Border */
+.neu-raised,
+.neu-raised-sm,
+.neu-raised-lg,
+.neu-raised-hover,
+.neu-raised-hover:hover {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border: 1px solid #EAE6ED !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.neu-pill {
+  background-color: #FCEEF4 !important;
+  background-image: none !important;
+  border: 1px solid #EAE6ED !important;
+  color: #54258A !important;
+  box-shadow: none !important;
+}
+
+.neu-icon-pink {
+  background-color: #F2EDF8 !important;
+  background-image: none !important;
+  border: 1px solid #EAE6ED !important;
+  color: #54258A !important;
+  box-shadow: none !important;
+}
+
+/* Navbar & Footer: Clean White with Subtle #EAE6ED Hairline Border */
+.neu-navbar {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border-top: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-bottom: 1px solid #EAE6ED !important;
+  box-shadow: none !important;
+}
+
+.neu-footer {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  border-top: 1px solid #EAE6ED !important;
+  box-shadow: none !important;
+}
+
+/* Input Fields & Forms: White + 1px #D1D5DB Border + 8px Radius */
+.neu-inset,
+.neu-inset-sm,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  border: 1px solid #D1D5DB !important;
+  box-shadow: none !important;
+  color: #403047 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #817687 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #54258A !important;
+  outline: 2px solid rgba(84, 37, 138, 0.14) !important;
+  outline-offset: 0px !important;
+}
+
+/* ==========================================================================
+   STANDARDIZED CLASSIC BUTTON SYSTEM (Primary / Secondary / Tertiary)
+   ========================================================================== */
+.btn-primary,
+.btn-secondary,
+.btn-tertiary,
+.neu-btn-primary,
+.neu-btn-secondary {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease !important;
+  transform: none !important;
+}
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.btn-tertiary:focus-visible,
+.neu-btn-primary:focus-visible,
+.neu-btn-secondary:focus-visible {
+  outline: 2px solid #7650A8 !important;
+  outline-offset: 2px !important;
+}
+
+/* Size Tokens */
+.btn-sm {
+  height: 34px !important;
+  font-size: 12px !important;
+  padding: 0 12px !important;
+  line-height: 1 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-md {
+  height: 38px !important;
+  font-size: 13px !important;
+  padding: 0 16px !important;
+  line-height: 1 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-lg {
+  height: 44px !important;
+  font-size: 14px !important;
+  padding: 0 20px !important;
+  line-height: 1 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* A. PRIMARY BUTTON (Solid Purple #54258A, White Text, 1px #54258A) */
+.btn-primary,
+.neu-btn-primary,
+.btn-purple-pink,
+.btn-pink,
+button[class*="neu-btn-primary"],
+a[class*="neu-btn-primary"] {
+  background-color: #54258A !important;
+  background-image: none !important;
+  color: #FFFFFF !important;
+  border: 1px solid #54258A !important;
+  border-radius: 8px !important;
+  font-weight: 600;
+  box-shadow: none !important;
+}
+
+.btn-primary:hover:not(:disabled),
+.neu-btn-primary:hover:not(:disabled),
+.btn-purple-pink:hover:not(:disabled),
+.btn-pink:hover:not(:disabled),
+button[class*="neu-btn-primary"]:hover:not(:disabled),
+a[class*="neu-btn-primary"]:hover:not(:disabled) {
+  background-color: #461E74 !important;
+  border-color: #461E74 !important;
+  color: #FFFFFF !important;
+  transform: none !important;
+}
+
+.btn-primary:active:not(:disabled),
+.neu-btn-primary:active:not(:disabled) {
+  background-color: #3B1863 !important;
+  border-color: #3B1863 !important;
+  transform: none !important;
+}
+
+.btn-primary:disabled,
+.neu-btn-primary:disabled {
+  background-color: #E9DFF3 !important;
+  border-color: #D8C7E8 !important;
+  color: #8E7BA4 !important;
+  cursor: not-allowed !important;
+}
+
+/* B. SECONDARY BUTTON (Light Lavender #F2EDF8, Purple Text #54258A, 1px #D8C7E8) */
+.btn-secondary {
+  background-color: #F2EDF8 !important;
+  color: #54258A !important;
+  border: 1px solid #D8C7E8 !important;
+  border-radius: 8px !important;
+  font-weight: 600;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #E9DFF3 !important;
+  border-color: #54258A !important;
+  color: #54258A !important;
+}
+
+.btn-secondary:active:not(:disabled) {
+  background-color: #DFD1EE !important;
+  border-color: #54258A !important;
+}
+
+.btn-secondary:disabled {
+  background-color: #F6F3FA !important;
+  border-color: #E5DCEB !important;
+  color: #A799B8 !important;
+  cursor: not-allowed !important;
+}
+
+/* C. TERTIARY BUTTON (Minimal Outlined White #FFFFFF, Purple Text #54258A, 1px #E5DCEB) */
+.btn-tertiary,
+.neu-btn-secondary,
+button[class*="neu-btn-secondary"],
+a[class*="neu-btn-secondary"] {
+  background-color: #FFFFFF !important;
+  background-image: none !important;
+  color: #54258A !important;
+  border: 1px solid #E5DCEB !important;
+  border-radius: 8px !important;
+  font-weight: 500;
+  box-shadow: none !important;
+}
+
+.btn-tertiary:hover:not(:disabled),
+.neu-btn-secondary:hover:not(:disabled),
+button[class*="neu-btn-secondary"]:hover:not(:disabled),
+a[class*="neu-btn-secondary"]:hover:not(:disabled) {
+  background-color: #F9F6FC !important;
+  border-color: #D8C7E8 !important;
+  color: #54258A !important;
+  transform: none !important;
+}
+
+.btn-tertiary:active:not(:disabled),
+.neu-btn-secondary:active:not(:disabled) {
+  background-color: #F2EDF8 !important;
+  border-color: #CDB8E0 !important;
+}
+
+.btn-tertiary:disabled,
+.neu-btn-secondary:disabled {
+  background-color: #FAF9FC !important;
+  border-color: #EAE6ED !important;
+  color: #A799B8 !important;
+  cursor: not-allowed !important;
+}
+
+/* Button Style 3: ACCENT (Light Pink/Lavender Background, Purple Text) */
+.btn-accent {
+  background-color: #FCEEF4 !important;
+  color: #54258A !important;
+  border: 1px solid #EAE6ED !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.btn-accent:hover {
+  background-color: #F2EDF8 !important;
+  border-color: #D8C7E8 !important;
+}
+
+/* Remove ALL shadows globally (default, hover, focus, active) */
+*,
+*::before,
+*::after,
+*:hover,
+*:focus,
+*:active,
+button,
+button:hover,
+button:focus,
+button:active {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* Default Ash-Grey Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1 !important;
+  border-radius: 9999px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8 !important;
+}

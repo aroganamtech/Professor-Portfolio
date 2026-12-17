@@ -1,0 +1,28 @@
+[
+  {
+    "draftId": "cand-draft-1797008127974",
+    "role": "candidate",
+    "step": 5,
+    "data": {
+      "firstName": "ADRIN FERNANDO",
+      "lastName": "Arun Kumar",
+      "username": "adrinjr",
+      "gender": "Male",
+      "dob": "2007-02-06",
+      "phone": "9876543210",
+      "email": "adrxnjr@gmail.com",
+      "highestQualification": "B.Tech / B.Sc",
+      "institution": "voc ",
+      "gradYear": "2026",
+      "fieldOfStudy": "computer science",
+      "skills": [
+        "python"
+      ],
+      "experienceYears": "1",
+      "preferredRoles": "ai",
+      "preferredLocation": "remote",
+      "availability": "Immediate"
+    },
+    "updatedAt": "2026-12-13T09:45:41.807Z"
+  }
+]

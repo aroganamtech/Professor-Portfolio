@@ -1,0 +1,10 @@
+{
+  "name": "professor-portfolio1-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix professor-portfolio1 run dev",
+    "build": "npm --prefix professor-portfolio1 run build",
+    "start": "npm --prefix professor-portfolio1 start"
+  }
+}

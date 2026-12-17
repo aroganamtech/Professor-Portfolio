@@ -1,0 +1,6 @@
+{
+  "name": "Professor Portfolio",
+  "description": "India's premier academic networking platform for professors to build professional portfolios, showcase research, and connect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

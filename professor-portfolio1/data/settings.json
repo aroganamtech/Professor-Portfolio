@@ -1,0 +1,46 @@
+{
+  "connectionCost": 10,
+  "profileViewCost": 1,
+  "refundOnDeclineOrExpiry": true,
+  "requestExpiryDays": 14,
+  "gstPercent": 18,
+  "packs": [
+    {
+      "id": "starter",
+      "name": "Starter Pack",
+      "credits": 10,
+      "priceInr": 39,
+      "active": true,
+      "description": "Perfect for trying out your first connection."
+    },
+    {
+      "id": "popular",
+      "name": "Popular Pack",
+      "credits": 30,
+      "priceInr": 99,
+      "badge": "MOST POPULAR",
+      "active": true,
+      "description": "Ideal for active faculty and researcher collaborations."
+    },
+    {
+      "id": "pro",
+      "name": "Pro Pack",
+      "credits": 100,
+      "priceInr": 299,
+      "badge": "BEST VALUE",
+      "active": true,
+      "description": "Best for frequent outreach and heavy users."
+    }
+  ],
+  "businessName": "Professor Portfolio",
+  "businessAddress": "Guindy Institutional Area, Chennai, Tamil Nadu 600025",
+  "gstin": "",
+  "allowSignups": {
+    "candidate": true,
+    "faculty": true,
+    "organisation": true
+  },
+  "organisationApprovalRequired": true,
+  "maintenanceMode": false,
+  "maintenanceMessage": "Platform maintenance is in progress. Please check back shortly."
+}

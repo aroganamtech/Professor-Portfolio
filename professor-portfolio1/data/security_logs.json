@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sec-1797151551794-fbd37c",
+    "timestamp": "2026-12-13T08:45:51.794Z",
+    "eventType": "ADMIN_LOGIN_SUCCESS",
+    "adminName": "Super Admin",
+    "adminEmail": "admin@professorportfolio.in",
+    "ip": "127.0.0.1",
+    "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)",
+    "details": "Signed in as super_admin"
+  },
+  {
+    "id": "sec-1797151275181-06d625",
+    "timestamp": "2026-12-13T08:41:15.181Z",
+    "eventType": "ADMIN_LOGIN_SUCCESS",
+    "adminName": "Super Admin",
+    "adminEmail": "admin@professorportfolio.in",
+    "ip": "127.0.0.1",
+    "device": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)",
+    "details": "Signed in as super_admin"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "admin-super-1",
+    "name": "Super Admin",
+    "email": "admin@professorportfolio.in",
+    "passwordHash": "7e6c6447da1f5b1e6718ff1d5e3017a4:4f6203de1288c8963538277f1b6c6c787dc89d9248458137b2a3ec00e1853d00c5e1aa67850999c09fc5b4f5414aa0b5aede8936786f41b236fe703b4fa9068c",
+    "role": "super_admin",
+    "status": "active",
+    "mustChangePassword": false,
+    "totpEnabled": false,
+    "tokenVersion": 1,
+    "created_at": "2026-12-13T08:40:50.314Z",
+    "lastLogin": "2026-12-13T08:45:51.792Z"
+  }
+]
